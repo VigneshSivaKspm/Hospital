@@ -1,0 +1,38 @@
+export const doctors = [
+  {
+    id: 'arjun-mehta',
+    name: 'Dr. Arjun Mehta',
+    specialty: 'Cardiology',
+    role: 'Senior Consultant – Cardiology',
+    focus: 'Preventive cardiac health and cardiovascular consultations.',
+    image: '/images/doctor-arjun.jpg',
+    alt: 'Fictional demonstration portrait of Dr. Arjun Mehta, Senior Consultant in Cardiology, wearing a white coat',
+  },
+  {
+    id: 'nisha-raman',
+    name: 'Dr. Nisha Raman',
+    specialty: 'Paediatrics',
+    role: 'Consultant – Paediatrics',
+    focus: 'Child wellness and developmental healthcare.',
+    image: '/images/doctor-nisha.jpg',
+    alt: 'Fictional demonstration portrait of Dr. Nisha Raman, Consultant in Paediatrics, wearing a white coat',
+  },
+  {
+    id: 'vivek-sharma',
+    name: 'Dr. Vivek Sharma',
+    specialty: 'Orthopaedics',
+    role: 'Consultant – Orthopaedics',
+    focus: 'Musculoskeletal assessment and joint health.',
+    image: '/images/doctor-vivek.jpg',
+    alt: 'Fictional demonstration portrait of Dr. Vivek Sharma, Consultant in Orthopaedics, wearing a white coat',
+  },
+  {
+    id: 'priya-menon',
+    name: 'Dr. Priya Menon',
+    specialty: 'Obstetrics & Gynaecology',
+    role: "Consultant – Women's Health",
+    focus: "Women's wellness and maternity consultations.",
+    image: '/images/doctor-priya.jpg',
+    alt: "Fictional demonstration portrait of Dr. Priya Menon, Consultant in Women's Health, wearing a white coat",
+  },
+];
