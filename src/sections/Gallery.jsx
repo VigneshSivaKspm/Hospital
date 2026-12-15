@@ -28,7 +28,7 @@ export default function Gallery() {
       <div className="container-aurelia">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <SectionHeading
-            eyebrow="INSIDE AURELIA CARE"
+            eyebrow="INSIDE LEO HOSPITAL"
             title="A Glimpse Into a Thoughtful Care Environment."
           />
           <p className="text-[0.84rem] text-[#71818A] md:max-w-[300px] md:text-right">

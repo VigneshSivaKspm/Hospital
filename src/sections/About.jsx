@@ -12,7 +12,7 @@ const coreValues = [
 ];
 
 /**
- * SECTION 05 — ABOUT AURELIA CARE
+ * SECTION 05 — ABOUT LEO HOSPITAL
  * Asymmetric 55/45 composition showcasing architectural interior and patient care.
  */
 export default function About() {
@@ -26,7 +26,7 @@ export default function About() {
               <div className="media-frame aspect-[4/3] rounded-[20px] border border-[#E4ECEA] shadow-[0_14px_36px_rgba(18,59,85,0.08)]">
                 <SafeImage
                   src="/images/about-interior.jpg"
-                  alt="Bright contemporary hospital reception and interior lounge at Aurelia Care"
+                  alt="Bright contemporary hospital reception and interior lounge at LEO Hospital"
                   className="h-full w-full object-cover"
                 />
               </div>
@@ -45,9 +45,9 @@ export default function About() {
           {/* Right Column */}
           <div className="lg:col-span-6" data-aos="fade-left">
             <SectionHeading
-              eyebrow="ABOUT AURELIA CARE"
+              eyebrow="ABOUT LEO HOSPITAL"
               title="Healthcare That Puts People First."
-              description="At Aurelia Care Multispeciality Hospital, we believe quality healthcare begins with understanding people. Our concept brings together medical expertise, modern facilities and compassionate service to create a healthcare experience centred around every patient's needs."
+              description="At LEO Hospital, we believe quality healthcare begins with understanding people. Our concept brings together medical expertise, modern facilities and compassionate service to create a healthcare experience centred around every patient's needs."
             />
 
             {/* Mission & Vision with subtle vertical teal accent line */}

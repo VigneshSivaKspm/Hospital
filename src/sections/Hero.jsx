@@ -49,7 +49,7 @@ export default function Hero() {
             </h1>
 
             <p className="mt-5 max-w-[540px] text-[1.03rem] sm:text-[1.08rem] leading-[1.72] text-[#71818A]">
-              Discover a better healthcare experience at Aurelia Care. From expert
+              Discover a better healthcare experience at LEO Hospital. From expert
               medical consultations to advanced diagnostics and comprehensive
               treatment, we bring trusted multispeciality care closer to you.
             </p>

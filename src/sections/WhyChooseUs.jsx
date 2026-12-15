@@ -31,7 +31,7 @@ const features = [
 ];
 
 /**
- * SECTION 07 — WHY CHOOSE AURELIA CARE
+ * SECTION 07 — WHY CHOOSE LEO HOSPITAL
  * Soft mint background with asymmetric two-column layout.
  */
 export default function WhyChooseUs() {
@@ -42,7 +42,7 @@ export default function WhyChooseUs() {
           {/* Left Side */}
           <div className="lg:col-span-5" data-aos="fade-right">
             <SectionHeading
-              eyebrow="THE AURELIA DIFFERENCE"
+              eyebrow="THE LEO DIFFERENCE"
               title="Thoughtful Healthcare. Every Step of the Way."
               description="Healthcare should feel informed, comfortable and personal. Our approach focuses on making every stage of the patient journey clear and supportive."
             />

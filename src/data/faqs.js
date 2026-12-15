@@ -1,9 +1,9 @@
 export const faqs = [
   {
     id: 'faq-1',
-    question: 'What medical specialities are represented at Aurelia Care?',
+    question: 'What medical specialities are represented at LEO Hospital?',
     answer:
-      "The Aurelia Care website showcases a fictional multispeciality hospital concept with departments including cardiology, orthopaedics, neurology, general medicine, paediatrics, women's health and diagnostics.",
+      "The LEO Hospital website showcases a fictional multispeciality hospital concept with departments including cardiology, orthopaedics, neurology, general medicine, paediatrics, women's health and diagnostics.",
   },
   {
     id: 'faq-2',

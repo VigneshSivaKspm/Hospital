@@ -17,7 +17,7 @@ export default function Facilities() {
           <SectionHeading
             eyebrow="CARE SUPPORTED BY MODERN FACILITIES"
             title="Designed Around Comfort, Care and Confidence."
-            description="Explore the essential healthcare environments and support facilities represented in the Aurelia Care hospital concept."
+            description="Explore the essential healthcare environments and support facilities represented in the LEO Hospital hospital concept."
           />
           <p className="text-[0.8rem] text-[#71818A] md:max-w-[260px] md:text-right">
             Illustrative facility concepts only — not operational hospital claims.

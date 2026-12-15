@@ -23,7 +23,7 @@ import CTA from './sections/CTA';
 import Contact from './sections/Contact';
 
 /**
- * Root single-page application for Aurelia Care Multispeciality Hospital.
+ * Root single-page application for LEO Hospital.
  */
 export default function App() {
   useEffect(() => {

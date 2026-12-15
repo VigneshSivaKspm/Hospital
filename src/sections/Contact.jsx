@@ -19,7 +19,7 @@ const contactDetails = [
   {
     label: 'Address (Demonstration Placeholder)',
     value:
-      'Aurelia Care Multispeciality Hospital, Healthcare Avenue, Coimbatore, Tamil Nadu, India — Demonstration Address.',
+      'LEO Hospital, Healthcare Avenue, Coimbatore, Tamil Nadu, India — Demonstration Address.',
     icon: MapPin,
   },
   {
@@ -55,7 +55,7 @@ export default function Contact() {
     <section id="contact" className="section-pad bg-white">
       <div className="container-aurelia">
         <SectionHeading
-          eyebrow="CONNECT WITH AURELIA CARE"
+          eyebrow="CONNECT WITH LEO HOSPITAL"
           title="We're Here to Help You Find Your Way."
           description="Explore the contact information and enquiry interface presented in this hospital website demonstration."
         />

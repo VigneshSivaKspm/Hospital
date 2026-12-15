@@ -22,7 +22,7 @@ export default function FAQ() {
             <SectionHeading
               eyebrow="HELPFUL INFORMATION"
               title="Questions, Answered."
-              description="Clear answers explaining the scope of this Aurelia Care hospital website demonstration."
+              description="Clear answers explaining the scope of this LEO Hospital hospital website demonstration."
             />
           </div>
 

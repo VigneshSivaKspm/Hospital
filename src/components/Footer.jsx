@@ -122,7 +122,7 @@ export default function Footer() {
             <strong className="font-semibold text-[#7CE0DA]">
               DEMONSTRATION WEBSITE:{' '}
             </strong>
-            Aurelia Care Multispeciality Hospital is a fictional brand created for
+            LEO Hospital is a fictional brand created for
             website design and portfolio presentation. All doctors, testimonials,
             contact information, statistics, packages, facilities and other business
             details are illustrative and must not be interpreted as verified
@@ -132,7 +132,7 @@ export default function Footer() {
 
         {/* Bottom Footer Row */}
         <div className="mt-8 pt-6 border-t border-white/12 flex flex-col sm:flex-row items-center justify-between gap-4 text-[0.82rem] text-white/70">
-          <p>Copyright © 2026 Aurelia Care. All rights reserved.</p>
+          <p>Copyright © 2026 LEO Hospital. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-5">
             <a href="#contact" className="hover:text-white transition-colors">
               Privacy Policy (Placeholder)
